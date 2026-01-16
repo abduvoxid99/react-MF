@@ -1,0 +1,118 @@
+.react-app {
+  width: 100%;
+}
+
+.react-header {
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #61dafb;
+}
+
+.react-header h3 {
+  color: #61dafb;
+  font-size: 1.3rem;
+  margin-bottom: 5px;
+}
+
+.status {
+  color: #4caf50;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.react-content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.counter-section,
+.message-section {
+  padding: 15px;
+  background: white;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+}
+
+.counter-section h4,
+.message-section h4 {
+  color: #333;
+  margin-bottom: 15px;
+  font-size: 1.1rem;
+}
+
+.counter {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.counter button {
+  width: 40px;
+  height: 40px;
+  border: none;
+  background: #61dafb;
+  color: white;
+  font-size: 1.5rem;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.counter button:hover {
+  background: #21a9c7;
+  transform: scale(1.1);
+}
+
+.count-value {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #333;
+  min-width: 60px;
+  text-align: center;
+}
+
+.message-input {
+  width: 100%;
+  padding: 10px;
+  border: 2px solid #61dafb;
+  border-radius: 5px;
+  font-size: 1rem;
+  margin-bottom: 10px;
+  outline: none;
+}
+
+.message-input:focus {
+  border-color: #21a9c7;
+}
+
+.message-display {
+  padding: 10px;
+  background: #f0f8ff;
+  border-radius: 5px;
+  color: #333;
+  font-weight: 500;
+}
+
+.info-box {
+  padding: 15px;
+  background: #e3f2fd;
+  border-radius: 8px;
+  border-left: 4px solid #2196f3;
+}
+
+.info-box p {
+  margin-bottom: 10px;
+  color: #1976d2;
+  font-weight: 500;
+}
+
+.info-box ul {
+  margin-left: 20px;
+  color: #555;
+}
+
+.info-box li {
+  margin-bottom: 5px;
+}
